@@ -7,7 +7,7 @@ const pillVariants = {
   visible: (index) => ({
     opacity: 1,
     y: 0,
-    transition: { delay: 0.03 * index, duration: 0.35, ease: "easeOut" }
+    transition: { delay: 0.04 * index, duration: 0.55, ease: "easeOut" }
   })
 };
 

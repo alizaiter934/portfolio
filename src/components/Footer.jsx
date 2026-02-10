@@ -7,7 +7,7 @@ export function Footer() {
     <motion.footer
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
-      transition={{ duration: 0.6, ease: "easeOut" }}
+      transition={{ duration: 0.9, ease: "easeOut" }}
       className="border-t border-brand-700 bg-brand-700"
     >
       <div className="section-padding">

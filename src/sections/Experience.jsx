@@ -7,7 +7,7 @@ const itemVariants = {
   visible: (index) => ({
     opacity: 1,
     y: 0,
-    transition: { delay: 0.06 * index, duration: 0.5, ease: "easeOut" }
+    transition: { delay: 0.08 * index, duration: 0.7, ease: "easeOut" }
   })
 };
 

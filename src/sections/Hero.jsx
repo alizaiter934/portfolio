@@ -7,7 +7,7 @@ const container = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { staggerChildren: 0.08, duration: 0.5, ease: "easeOut" }
+    transition: { staggerChildren: 0.12, duration: 0.7, ease: "easeOut" }
   }
 };
 
@@ -92,7 +92,7 @@ export function Hero() {
         <motion.aside
           initial={{ opacity: 0, x: 40 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.7, delay: 0.15, ease: "easeOut" }}
+          transition={{ duration: 0.9, delay: 0.2, ease: "easeOut" }}
           className="order-1 max-w-sm rounded-3xl border border-slate-200 bg-white p-6 shadow-soft sm:mx-auto lg:order-2 lg:mx-0"
         >
           <div className="flex flex-col items-center gap-4 sm:flex-row">
