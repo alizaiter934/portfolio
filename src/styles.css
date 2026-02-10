@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  @apply bg-slate-50 text-slate-900 font-sans antialiased;
+}
+
+::selection {
+  background-color: rgba(0, 115, 230, 0.16);
+  color: #0f172a;
+}
+
+.section-padding {
+  @apply px-6 sm:px-8 lg:px-16 xl:px-28;
+}
+
+.max-width {
+  @apply max-w-6xl mx-auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+

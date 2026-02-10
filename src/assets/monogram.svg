@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Personal mark</title>
+  <desc id="desc">Simple corporate-style monogram.</desc>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#F3F7FB" stroke="#C6DDF2" />
+  <path d="M20 42V22h4.5l7 11.5L38.4 22H43v20h-4.3V31.6l-7.2 11.3h-.1L24.1 31.7V42H20Z" fill="#005BB5"/>
+</svg>
+
